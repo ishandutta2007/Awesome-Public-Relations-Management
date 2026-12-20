@@ -48,6 +48,7 @@ Below is a curated table of leading commercial PR platforms, sorted by estimated
 | 🤖 **[Prowly (Semrush AI PR Toolkit)](https://www.prowly.com/)** | AI-driven PR platform (by Semrush) offering journalist databases, pitching tools, media monitoring, and press portals. | $258 / month (billed annually) or $369 / month (billed monthly) | 7-day free trial | **~$3M+** ARR (Acquired by Semrush) |
 | 📊 **[CoverageBook](https://www.coveragebook.com/)** | Specialized PR tool designed for compiling beautiful, automated coverage books and measuring campaign coverage metrics. | $99 / month (Bronze plan, up to 100 clips/month & 5 users) | 30-day free trial (up to 50 clips import, no credit card required) | **~$1.7M** ARR |
 | 🚀 **[Propel](https://www.propelsoftware.com/)** | AI-powered PR management and media relations platform for managing journalist pitches and tracking campaign outcomes. | $99 / month (Single-user plan, billed annually) or custom team packages | No self-service free tier or free trial (guided sales demo upon request) | Private (Growth-stage venture backed) |
+| ✨ **[Cotton](https://www.heycotton.app/for/public-relations)** | Chrome side-panel AI assistant for PR teams that tracks journalist threads, briefs, and follow-ups beside Gmail and docs. | See site | See site | Not listed |
 
 ---
 
